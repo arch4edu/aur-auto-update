@@ -3,4 +3,4 @@ nvchecker:
   source: regex
   url: https://www.pypy.org/download.html
 test: true
-oldver: 8.0.1
+oldver: "8.1.1"
