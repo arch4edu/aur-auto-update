@@ -4,4 +4,4 @@ nvchecker:
   strip_release: true
 test: true
 repository: arch4edu
-oldver: 3.2.12
+oldver: "3.4.0"
