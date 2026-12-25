@@ -1,8 +1,0 @@
-nvchecker:
-  github: testcontainers/testcontainers-python
-  source: github
-  use_max_tag: true
-  prefix: testcontainers-v
-  include_regex: '^testcontainers-v[0-9.]+$'
-test: true
-oldver: 4.15.0
