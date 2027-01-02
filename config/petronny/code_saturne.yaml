@@ -6,4 +6,4 @@ nvchecker:
   include_regex: 'v[0-9]+(\.[0-9]+)+'
 test: true
 repository: arch4edu
-oldver: 9.2.0
+oldver: "9.3.0"
